@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main  # mainブランチへのpushで自動デプロイ
+  workflow_dispatch: {}  # ← 手動実行を許可（重要）
 
 jobs:
   deploy:
