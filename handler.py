@@ -47,7 +47,8 @@ def api_handler(event, context):
 
         return {
             "statusCode": 200,
-            "body": json.dumps({"ok": True, "user": user, "status": status, "ts": ts}, ensure_ascii=False)
+            
+            "body": json.dumps({"ok": True, "user": user, "status": status, "ts": ts,  "message": "Hello from SAM + CI/CD update test!"}, ensure_ascii=False)
         }
 
     except Exception as e:
